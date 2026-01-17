@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+openpyxl
+langgraph
+langchain-google-vertexai
+langchain-google-genai
+sqlalchemy
+yfinance
+honcho
+python-dotenv
+importlib-metadata
